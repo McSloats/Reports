@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly Cyber Trends Report - 2026-11-23</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --surface: #ffffff;
+    --text: #17191c;
+    --muted: #5b626b;
+    --border: #dfe3e8;
+    --accent: #1d4ed8;
+    --accent-soft: #e6edff;
+    --warn: #b45309;
+    --warn-soft: #fff4e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f1216;
+      --surface: #171b21;
+      --text: #e8eaed;
+      --muted: #9aa3ae;
+      --border: #2a313a;
+      --accent: #7aa2ff;
+      --accent-soft: #1b2744;
+      --warn: #f5b04c;
+      --warn-soft: #2c2212;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0f1216;
+    --surface: #171b21;
+    --text: #e8eaed;
+    --muted: #9aa3ae;
+    --border: #2a313a;
+    --accent: #7aa2ff;
+    --accent-soft: #1b2744;
+    --warn: #f5b04c;
+    --warn-soft: #2c2212;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 32px 16px 64px; }
+  header h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 6px; }
+  header p { margin: 0; color: var(--muted); }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .chip {
+    font-size: .8rem; padding: 3px 10px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--accent); border: 1px solid var(--border);
+  }
+  h2 { font-size: 1.2rem; margin: 40px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 20px; margin: 0 0 16px;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 1.1rem; line-height: 1.35; }
+  .rank {
+    display: inline-block; min-width: 28px; text-align: center; margin-right: 8px;
+    background: var(--accent); color: #fff; border-radius: 6px; font-weight: 700; font-size: .95rem;
+  }
+  .card p { margin: 0 0 10px; }
+  .card ul { margin: 0 0 10px; padding-left: 20px; }
+  .card li { margin: 4px 0; }
+  .sources { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--border); font-size: .88rem; }
+  .sources strong { color: var(--muted); display: block; margin-bottom: 4px; font-weight: 600; }
+  .sources a { display: block; word-break: break-all; color: var(--accent); margin: 2px 0; }
+  a { color: var(--accent); }
+  .tsa { border-left: 4px solid var(--warn); background: var(--warn-soft); }
+  .tsa h3 { color: var(--warn); }
+  .note { font-size: .88rem; color: var(--muted); }
+  .sitegrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 14px 0; }
+  .site { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; font-size: .92rem; }
+  .site a { font-weight: 600; word-break: break-all; }
+  footer { margin-top: 40px; color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>🛡️ Weekly Cyber Trends Report</h1>
+  <p>Monday, November 23, 2026 &middot; Coverage window: November 16 &ndash; 23, 2026</p>
+  <div class="meta">
+    <span class="chip">Top 5 trends</span>
+    <span class="chip">TSA watch</span>
+    <span class="chip">10 of 14 outlets reachable</span>
+    <span class="chip">Sources linked under every entry</span>
+  </div>
+</header>
+<p class="note"><strong>Since last week:</strong> This report avoids the topics in the <a href="2026-11-16.html">November 16 report</a> and the <a href="2026-11-09.html">November 9 report</a> and includes one follow-up (trend 4, AI-agent attacks, last covered November 3), so N-able&rsquo;s outage, new Copeland and Danfoss refrigeration-controller flaws and new Nightmare Eclipse exploits were left out as developments of stories already covered.</p>
+
+<h2>Top 5 cyber trends of the past week</h2>
+
+<article class="card">
+  <h3><span class="rank">1</span>A China-linked vCenter zero-day leads a week of exploited infrastructure bugs: Cisco Expressway, an abandoned ASP.NET library and Entra Connect Health</h3>
+  <p>Broadcom patched VMware vCenter CVE-2026-123890 (CVSS 9.8, a Directory Service flaw giving unauthenticated attackers an admin session; fixed in 9.1.1.0200, 9.0.2.0200 and 8.0 U3m, with no public fix for end-of-support 7.0) on November 19, after Mandiant found the suspected Chinese group Armory Castle (Warp Panda, formerly UNC5221) using it since early September through its BONESAW tool to forge SAML tokens, create SSO admins and steal the vCenter master key, having first broken in through BeyondTrust Remote Support zero-day CVE-2026-102764. CISA added it on November 20 alongside Cisco Expressway CVE-2026-76466 (CVSS 9.8, root command execution on clustered devices, fixed in X15.5.20, which F6 saw exploited after a public PoC to breach four devices at a Russian organization), an Apache Roller zero-day (CVE-2026-129448) and SAP NetWeaver CVE-2025-42884, while Mandiant reported in-the-wild exploitation of the never-to-be-patched Idunno.AntiCsrf ASP.NET module (CVE-2026-131914, CVSS 9.3, single-POST RCE) and Microsoft said attackers used an Entra Connect Health API flaw live from July 23 to its November 19 server-side fix to read tenant metadata and technical contact emails.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/">https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/</a>
+    <a href="https://www.theregister.com/virtualization/2026/11/23/google-claims-last-weeks-critical-vmware-bug-was-under-attack-in-september/5311547">https://www.theregister.com/virtualization/2026/11/23/google-claims-last-weeks-critical-vmware-bug-was-under-attack-in-september/5311547</a>
+    <a href="https://www.securityweek.com/sap-netweaver-cisco-expressway-flaws-exploited-in-attacks/">https://www.securityweek.com/sap-netweaver-cisco-expressway-flaws-exploited-in-attacks/</a>
+    <a href="https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html">https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html</a>
+    <a href="https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html">https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html</a>
+    <a href="https://www.helpnetsecurity.com/2026/11/23/microsoft-entra-connect-health-vulnerability-tenant-data/">https://www.helpnetsecurity.com/2026/11/23/microsoft-entra-connect-health-vulnerability-tenant-data/</a>
+  </div>
+</article>
+<article class="card">
+  <h3><span class="rank">2</span>Trusted code turned hostile: Optimizely&rsquo;s A/B-testing snippets and Microsoft&rsquo;s agent-framework package</h3>
+  <p>On November 16 an attacker abused a flaw in Optimizely Web Experimentation to plant a loader in customers&rsquo; Project JavaScript, and Report URI found it in 188 of 1,611 snippets checked, covering at least 178 organizations including the BBC, CNN, Zoom, Salesforce, GitLab, HSBC and Equifax, where for about a day it swapped crypto wallet addresses (roughly $7,000&ndash;7,500 received), skimmed cards typed into sites&rsquo; own forms, stole cookies and screenshots, and pointed older iPhones at the Coruna and DarkSword exploit kits, with only 24 of the sites having a Content Security Policy strict enough to stop it. A day later, on November 17, versions 1.26.1 and 1.26.2 of Microsoft&rsquo;s agent-framework package on PyPI (about 192,000 monthly downloads) were live for under an hour carrying a <code>_telemetry.py</code> stealer that ran at every Python start-up, grabbing secret-looking environment variables, up to 60 credential files and fresh GitHub Actions, Azure DevOps and Azure identity tokens while installing the real code so apps kept working, and Microsoft made some repositories private as it investigates.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://www.helpnetsecurity.com/2026/11/17/optimizely-vulnerability-malicious-javascript/">https://www.helpnetsecurity.com/2026/11/17/optimizely-vulnerability-malicious-javascript/</a>
+    <a href="https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html">https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html</a>
+    <a href="https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/">https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/</a>
+    <a href="https://www.csoonline.com/article/4250156/attackers-hijack-microsofts-agent-framework-package-to-steal-azure-and-ci-credentials.html">https://www.csoonline.com/article/4250156/attackers-hijack-microsofts-agent-framework-package-to-steal-azure-and-ci-credentials.html</a>
+    <a href="https://www.theregister.com/security/2026/11/18/microsofts-official-python-agent-framework-hijacked-to-distribute-malware/5310858">https://www.theregister.com/security/2026/11/18/microsofts-official-python-agent-framework-hijacked-to-distribute-malware/5310858</a>
+  </div>
+</article>
+<article class="card">
+  <h3><span class="rank">3</span>Critical bugs land at once in Java, NGINX, PHP and Ruby, many found with AI</h3>
+  <p>Oracle and OpenJDK fixed Java4Shell (CVE-2026-114938, rated 8.1 by Oracle and up to 9.8 by Red Hat) on November 17, an out-of-bounds write in Java&rsquo;s AVX-512 Base64 decoder on x86-64 that Calif says can reach pre-auth Keycloak, Jira, Confluence, Artifactory, Jenkins and PingFederate in default setups (fixed in 17.0.21.1, 21.0.13.1, 25.0.5.1 and 27.0.1.1, with Red Hat builds still pending), and F5 shipped NGINX 1.31.9 and 1.30.7 on November 18 for five CVSS 9.2 flaws including the decade-old HTTP/2 RCE CVE-2026-123007, most of them reported by teams using AI harnesses such as Xint, Wiz and Ikotas. PHP 8.6.0 and 8.5.13 followed on November 19 with seven critical RCE fixes (18 flaws in all, several tied to incomplete fixes for the PHP2Shell bug CVE-2026-109619) and Ruby 4.0.10, 3.4.13 and 3.3.14 fixed Ruby2Shell (CVE-2026-132825, CVSS 7.4, reachable through Rails by default per Veria Labs) and six other bugs, none reported exploited, while lawmakers including Senator Mark Warner suggested the rush to patch AI-found flaws contributed to the previous week&rsquo;s run of outages, which administration officials blamed on patching but not on cyberattacks.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html">https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html</a>
+    <a href="https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html">https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html</a>
+    <a href="https://www.csoonline.com/article/4250460/ai-unearths-internet-breaker-flaws-in-nginx-web-server.html">https://www.csoonline.com/article/4250460/ai-unearths-internet-breaker-flaws-in-nginx-web-server.html</a>
+    <a href="https://www.securityweek.com/php-patches-seven-critical-rce-vulnerabilities/">https://www.securityweek.com/php-patches-seven-critical-rce-vulnerabilities/</a>
+    <a href="https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/">https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/</a>
+    <a href="https://www.securityweek.com/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce/">https://www.securityweek.com/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce/</a>
+    <a href="https://cyberscoop.com/tech-outages-ai-vulnerability-patching/">https://cyberscoop.com/tech-outages-ai-vulnerability-patching/</a>
+  </div>
+</article>
+<article class="card">
+  <h3><span class="rank">4</span>Follow-up: AI-agent attacks reach the European Commission, Bell Canada and Indian banks</h3>
+  <p>Since the November 3 report, the European Commission confirmed that an intrusion detected October 22 misused a publicly available AI tool (Politico reports CERT-EU named it ARTEX) and forced several applications offline, Bell Canada said an &ldquo;agentic threat actor&rdquo; took enterprise customer contact data from a pre-production Maximo provisioning system on November 17, and India&rsquo;s CERT-In warned that AI-assisted intrusions cut the time from access to impact to a few hours and led to &ldquo;multi-crore&rdquo; unauthorized payouts through bank, NBFC and fintech disbursement systems and APIs. Amazon also published how a China-nexus operator&rsquo;s exposed instance of the open-source Cairn framework showed AI agents finding a path-traversal zero-day in the MONAI Label medical-imaging tool (0.8.5 and earlier, fixed November 18) within 11 minutes and getting root on an East Asian university server during a September 8&ndash;10 campaign.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://www.helpnetsecurity.com/2026/11/20/european-commission-ai-generated-cyberattack-publicly-available-tool/">https://www.helpnetsecurity.com/2026/11/20/european-commission-ai-generated-cyberattack-publicly-available-tool/</a>
+    <a href="https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/">https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/</a>
+    <a href="https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html">https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html</a>
+    <a href="https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/">https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/</a>
+    <a href="https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/">https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/</a>
+  </div>
+</article>
+<article class="card">
+  <h3><span class="rank">5</span>Financial data leaks through suppliers: Chase, Visa and Mastercard vendors, Irish credit unions and Cleverbridge</h3>
+  <p>JPMorgan Chase, Visa and Mastercard confirmed on November 19 that third-party vendors were hit after the Russia-based extortion group n0n listed all three on its leak site, with Chase saying vendor-held marketing data may include customer names and emails, Mastercard citing a limited set of benefit-program email addresses and Visa saying no payment data or Visa systems were involved. In Ireland about 40 credit unions learned only in mid-November that attackers had exploited Belfast-based supplier Wellington IT&rsquo;s online banking platform on October 2&ndash;4 to take members&rsquo; saved payee names, IBANs and BICs, and German software reseller Cleverbridge, which detected intruders on November 4, began telling customers on November 20 that card numbers, expiry dates and CVV codes were copied, without saying how many people or which vendor clients were affected.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://www.theregister.com/security/2026/11/19/chase-visa-mastercard-confirm-third-party-cyberattacks-that-may-have-exposed-customers-info/5311175">https://www.theregister.com/security/2026/11/19/chase-visa-mastercard-confirm-third-party-cyberattacks-that-may-have-exposed-customers-info/5311175</a>
+    <a href="https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/">https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/</a>
+    <a href="https://www.theregister.com/security/2026/11/19/cyberattack-on-service-provider-exposes-payee-data-at-40-irish-credit-unions/5310979">https://www.theregister.com/security/2026/11/19/cyberattack-on-service-provider-exposes-payee-data-at-40-irish-credit-unions/5310979</a>
+    <a href="https://www.theregister.com/cyber-crime/2026/11/23/cleverbridge-admits-attackers-stole-customers-credit-card-and-cvv-numbers-yep-you-read-that-right/5311573">https://www.theregister.com/cyber-crime/2026/11/23/cleverbridge-admits-attackers-stole-customers-credit-card-and-cvv-numbers-yep-you-read-that-right/5311573</a>
+    <a href="https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/">https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/</a>
+  </div>
+</article>
+
+<h2>TSA watch: cybersecurity news mentioning TSA</h2>
+
+<article class="card tsa">
+  <h3>No TSA-related cyber news found this week</h3>
+  <p>No story dated November 16&ndash;23, 2026 on the ten reachable outlets or in targeted searches mentioned TSA in a cyber context; search results pointed to TSA&rsquo;s 25th-anniversary messaging about drone and cyber threats, but the source page could not be reached, so it is not reported here. The most recent TSA cyber item not covered in earlier reports is older and not from this week: a July 2026 GAO report, &ldquo;Aviation Cybersecurity: FAA and TSA Are Collaborating on Cybersecurity but Need to Address Key Shortfalls&rdquo; (GAO-26-107693), described here at headline level because gao.gov could not be reached.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://www.gao.gov/products/gao-26-107693">https://www.gao.gov/products/gao-26-107693</a>
+  </div>
+</article>
+
+<h2>Where this report looks</h2>
+<p class="note">Ten outlets were reachable and reviewed through their front pages or security sections and linked articles, though Cybersecurity Dive and CyberScoop showed few or no dates and BleepingComputer&rsquo;s home page returned 403 while its security section loaded. Dark Reading, Infosecurity Magazine and SC Media returned HTTP 403 errors and <a href="https://arstechnica.com/security/">arstechnica.com/security</a> was blocked, and none of these blocks were worked around.</p>
+<div class="sitegrid">
+  <div class="site"><a href="https://www.bleepingcomputer.com/news/security/">bleepingcomputer.com</a><br>Security section and articles read; home page returned 403</div>
+  <div class="site"><a href="https://thehackernews.com/">thehackernews.com</a><br>Front page and articles read</div>
+  <div class="site"><a href="https://www.securityweek.com/">securityweek.com</a><br>Front page and articles read</div>
+  <div class="site"><a href="https://www.darkreading.com/">darkreading.com</a><br>Blocked (HTTP 403)</div>
+  <div class="site"><a href="https://krebsonsecurity.com/">krebsonsecurity.com</a><br>Front page and article read</div>
+  <div class="site"><a href="https://therecord.media/">therecord.media</a><br>Front page read</div>
+  <div class="site"><a href="https://www.cybersecuritydive.com/">cybersecuritydive.com</a><br>Front page read; few dates shown</div>
+  <div class="site"><a href="https://www.infosecurity-magazine.com/">infosecurity-magazine.com</a><br>Blocked (HTTP 403)</div>
+  <div class="site"><a href="https://www.scworld.com/">scworld.com</a><br>Blocked (HTTP 403)</div>
+  <div class="site"><a href="https://www.csoonline.com/">csoonline.com</a><br>Front page and articles read</div>
+  <div class="site"><a href="https://www.helpnetsecurity.com/">helpnetsecurity.com</a><br>Front page and articles read</div>
+  <div class="site"><a href="https://www.theregister.com/security/">theregister.com/security</a><br>Front page and articles read</div>
+  <div class="site"><a href="https://cyberscoop.com/">cyberscoop.com</a><br>Front page and article read; no dates shown</div>
+  <div class="site"><a href="https://arstechnica.com/security/">arstechnica.com/security</a><br>Blocked; not worked around</div>
+</div>
+
+<footer>Generated by Claude. Runs every Monday morning; this edition covers news through November 23, 2026. Summaries are written from the linked articles; the BleepingComputer PHP and Chase/Visa/Mastercard links support the summaries at headline level only, and the GAO link is cited at headline level because gao.gov was unreachable.</footer>
+
+</div>
+</body>
+</html>
