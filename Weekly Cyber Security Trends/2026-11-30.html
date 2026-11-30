@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly Cyber Trends Report - 2026-11-30</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --surface: #ffffff;
+    --text: #17191c;
+    --muted: #5b626b;
+    --border: #dfe3e8;
+    --accent: #1d4ed8;
+    --accent-soft: #e6edff;
+    --warn: #b45309;
+    --warn-soft: #fff4e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f1216;
+      --surface: #171b21;
+      --text: #e8eaed;
+      --muted: #9aa3ae;
+      --border: #2a313a;
+      --accent: #7aa2ff;
+      --accent-soft: #1b2744;
+      --warn: #f5b04c;
+      --warn-soft: #2c2212;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0f1216;
+    --surface: #171b21;
+    --text: #e8eaed;
+    --muted: #9aa3ae;
+    --border: #2a313a;
+    --accent: #7aa2ff;
+    --accent-soft: #1b2744;
+    --warn: #f5b04c;
+    --warn-soft: #2c2212;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 32px 16px 64px; }
+  header h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 6px; }
+  header p { margin: 0; color: var(--muted); }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .chip {
+    font-size: .8rem; padding: 3px 10px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--accent); border: 1px solid var(--border);
+  }
+  h2 { font-size: 1.2rem; margin: 40px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 20px; margin: 0 0 16px;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 1.1rem; line-height: 1.35; }
+  .rank {
+    display: inline-block; min-width: 28px; text-align: center; margin-right: 8px;
+    background: var(--accent); color: #fff; border-radius: 6px; font-weight: 700; font-size: .95rem;
+  }
+  .card p { margin: 0 0 10px; }
+  .card ul { margin: 0 0 10px; padding-left: 20px; }
+  .card li { margin: 4px 0; }
+  .sources { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--border); font-size: .88rem; }
+  .sources strong { color: var(--muted); display: block; margin-bottom: 4px; font-weight: 600; }
+  .sources a { display: block; word-break: break-all; color: var(--accent); margin: 2px 0; }
+  a { color: var(--accent); }
+  .tsa { border-left: 4px solid var(--warn); background: var(--warn-soft); }
+  .tsa h3 { color: var(--warn); }
+  .note { font-size: .88rem; color: var(--muted); }
+  .sitegrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 14px 0; }
+  .site { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; font-size: .92rem; }
+  .site a { font-weight: 600; word-break: break-all; }
+  footer { margin-top: 40px; color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>🛡️ Weekly Cyber Trends Report</h1>
+  <p>Monday, November 30, 2026 &middot; Coverage window: November 23 &ndash; 30, 2026</p>
+  <div class="meta">
+    <span class="chip">Top 5 trends</span>
+    <span class="chip">TSA watch</span>
+    <span class="chip">10 of 14 outlets reachable</span>
+    <span class="chip">Sources linked under every entry</span>
+  </div>
+</header>
+<p class="note"><strong>Since last week:</strong> This report avoids the topics in the <a href="2026-11-23.html">November 23 report</a> and the <a href="2026-11-16.html">November 16 report</a> and includes one follow-up (trend 4, ARTEX and AI-agent attacks, last covered November 23), so CISA&rsquo;s new Danfoss refrigeration-controller listings, Palo Alto&rsquo;s Fragnesia exploitation in PHP2Shell attacks and new Check Point server attacks were left out as developments of stories already covered.</p>
+
+<h2>Top 5 cyber trends of the past week</h2>
+
+<article class="card">
+  <h3><span class="rank">1</span>U.S. federal agencies hit one after another: FinCEN, a CIA/ODNI intelligence system, the FBI&rsquo;s NCIC and the Air Force cloud</h3>
+  <p>Treasury&rsquo;s FinCEN said around November 24&ndash;25 that unauthorized access to &ldquo;a limited subset of its systems&rdquo; forced it to take some services offline and give filers temporary deadline relief, the same week the New York Times and CyberScoop reported a breach of an unclassified open-source intelligence analysis system used by the CIA and ODNI (a source said classified networks were not involved) and the FBI investigated an apparent hack, reportedly on November 19, of its National Crime Information Center database, which would be its second incident this year after ShinyHunters&rsquo; September breach of its jobs site. Reuters and the AP also reported that intruders reached the Air Force&rsquo;s Cloud One platform earlier this year, which an anonymous source called contained and not mission-critical while the National Security Council and Homeland Security Council review it, and in the UK the Department for Work and Pensions took some online services offline on November 27 after a cyber incident, saying benefit and pension payments were unaffected.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/">https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/</a>
+    <a href="https://cyberscoop.com/cia-odni-osint-data-breach/">https://cyberscoop.com/cia-odni-osint-data-breach/</a>
+    <a href="https://therecord.media/fbi-cyberattack-data-breach">https://therecord.media/fbi-cyberattack-data-breach</a>
+    <a href="https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/">https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/</a>
+    <a href="https://therecord.media/uk-department-work-pensions-cyber-incident">https://therecord.media/uk-department-work-pensions-cyber-incident</a>
+  </div>
+</article>
+<article class="card">
+  <h3><span class="rank">2</span>A fresh exploitation wave: Drupal&rsquo;s leftover installer gap, Mitel MiCollab zero-days, Juniper, Xen Orchestra, GeoServer and Cacti</h3>
+  <p>Drupal warned on November 26 that CVE-2026-136716, a &ldquo;highly critical&rdquo; gap left by its earlier Fail2Install installer fix (CVE-2026-132165), is being used to take over sites stuck in incomplete install states (fixed in 11.4.14, 11.3.23 and 10.6.23, with a CISA deadline of November 30), and on November 25 CISA added five Mitel MiCollab AWV flaws, including command-injection CVE-2026-133323 (CVSS 10), that Accenture saw exploited as zero-days by an attacker whose servers talked to commercial AI APIs and who reached root within about 30 minutes, along with Juniper Session Smart Conductor/Router CVE-2026-103406 (CVSS 9.8, root command injection) and Xen Orchestra authentication bypass CVE-2026-133469 (CVSS 9.8). watchTowr saw attackers probing a five-flaw GeoServer RCE chain (built around the predictable cookie-signing key CVE-2026-120705 and fixed in 3.0.2, 2.28.6 and 2.27.7) less than two days after its disclosure, and a researcher published a four-request proof of concept for an unauthenticated RCE in Cacti 1.2.31 through the guest account, which has no CVE yet and whose fixes are merged ahead of Cacti 1.2.32.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html">https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html</a>
+    <a href="https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html">https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html</a>
+    <a href="https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/">https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/</a>
+    <a href="https://www.csoonline.com/article/4253667/new-geoserver-rce-exploit-chain-seen-in-the-wild-two-days-after-disclosure.html">https://www.csoonline.com/article/4253667/new-geoserver-rce-exploit-chain-seen-in-the-wild-two-days-after-disclosure.html</a>
+    <a href="https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html">https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html</a>
+  </div>
+</article>
+<article class="card">
+  <h3><span class="rank">3</span>Security and developer platforms breached: 1Password and SAP via GitHub, plus Hex.pm, pCloud Pass and Rackspace Spot</h3>
+  <p>1Password disclosed that an intruder using an employee&rsquo;s corporate GitHub account, first spotted November 19, copied private source code, reached its CI/CD system and pushed malicious code to backend services that took a subset of customers&rsquo; names, emails, public keys, SRP parameters and invitation and recovery tokens, without touching vault contents, while SAP confirmed suspicious activity in its GitHub, where Der Spiegel&rsquo;s sources say stolen employee tokens were used to copy and alter code, leading SAP to replace signing keys and pause automated development pipelines as it said no customer business data was accessed. The Elixir/Erlang registry Hex.pm said an attacker sent 69 requests exploiting a CVSS 10 deserialization bug (CVE-2026-129514) on November 23 and may have read password and API-key hashes and 2FA secrets, pCloud confirmed that attackers exposed a small number of pCloud Pass users&rsquo; emails and attempted logins, and Rackspace is shutting down its Spot cloud on December 8 after intruders with leaked credentials spent nearly 22 hours on November 17 creating pods and reaching Kubernetes Secrets in customer clusters.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html">https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html</a>
+    <a href="https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/">https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/</a>
+    <a href="https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/">https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/</a>
+    <a href="https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html">https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html</a>
+    <a href="https://www.theregister.com/cyber-crime/2026/11/26/rackspace-pulls-plug-on-spot-cloud-service-after-security-breach/5312352">https://www.theregister.com/cyber-crime/2026/11/26/rackspace-pulls-plug-on-spot-cloud-service-after-security-breach/5312352</a>
+  </div>
+</article>
+<article class="card">
+  <h3><span class="rank">4</span>Follow-up: Microsoft ties ARTEX to Chinese and North Korean state hackers, and Switzerland confirms AI-agent breaches</h3>
+  <p>Since last week&rsquo;s report noted ARTEX in the European Commission intrusion, Microsoft said China-linked Salt Typhoon, Crystal Typhoon, Storm-0940 and Storm-3358 and North Korea&rsquo;s Onyx Sleet and Pearl Sleet are now using the open-source LLM-driven pentest framework (posted to GitHub in July and now sold as &ldquo;ARTEX Pro&rdquo; by ThreatBook, which Microsoft does not tie to the attacks), citing a Storm-0940 Microsoft 365 password spray with more than 151,000 failed sign-ins that reached privileged access in under three hours. Switzerland&rsquo;s NCSC confirmed its first AI-agent intrusions, with attackers succeeding in four of five confirmed cases including two of three critical infrastructure operators, and said the number of freely reachable AI attack tools has nearly doubled since October, while the UK NCSC noted such agents &ldquo;trade stealth for speed&rdquo; and are noisy in logs.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/">https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/</a>
+    <a href="https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html">https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html</a>
+  </div>
+</article>
+<article class="card">
+  <h3><span class="rank">5</span>Poisoned downloads: trojanized Q-Dir and DesktopOK, a Microsoft Store RAT and North Korea&rsquo;s PolinRider repos</h3>
+  <p>SoftwareOK&rsquo;s official site and in-app updaters served trojanized Q-Dir (12.83&ndash;12.85) and DesktopOK (12.82 and 12.85) installers that, per AhnLab, dropped a Python RAT persisting as a fake Microsoft Edge scheduled task and reporting installed security products to its C2 server, and eSentire found a Microsoft Store app, &ldquo;Setup Assistant&rdquo; from ETPS Ltd, installed through a fake Snipping Tool site and delivering the Vinci RAT backdoor with an AMSI bypass and remote shells, which Microsoft initially told eSentire was &ldquo;not a violation of our terms.&rdquo; Apiiro and SafeDep tied the North Korea-linked PolinRider campaign to 7,609 GitHub repositories across 2,330 mostly genuine developer accounts, where stolen tokens were used to slip a loader that reads its next stage from Ethereum transactions into build files while keeping the original commit metadata, so that building a project or, in the newest wave, simply opening it in VS Code runs the malware.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html">https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html</a>
+    <a href="https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html">https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html</a>
+    <a href="https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html">https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html</a>
+  </div>
+</article>
+
+<h2>TSA watch: cybersecurity news mentioning TSA</h2>
+
+<article class="card tsa">
+  <h3>No TSA-related cyber news found this week</h3>
+  <p>No story dated November 23&ndash;30, 2026 on the ten reachable outlets or in targeted searches mentioned TSA in a cyber context, even amid the week&rsquo;s run of federal breaches, and the TSA items that searches surfaced were either already covered in earlier reports or could not be checked at the source because the publisher&rsquo;s site was unreachable. The closest item is The Record&rsquo;s November 23 roundup of this year&rsquo;s federal incidents, which notes that the Transportation Department had a cybersecurity incident in 2026 but does not mention TSA.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://therecord.media/fbi-cyberattack-data-breach">https://therecord.media/fbi-cyberattack-data-breach</a>
+  </div>
+</article>
+
+<h2>Where this report looks</h2>
+<p class="note">Ten outlets were reachable and reviewed through their front pages or security sections and linked articles, though Cybersecurity Dive and CyberScoop showed few or no dates and BleepingComputer&rsquo;s article pages returned 403 while its security news list loaded. Dark Reading, Infosecurity Magazine and SC Media returned HTTP 403 errors and <a href="https://arstechnica.com/security/">arstechnica.com/security</a> was blocked, and none of these blocks were worked around.</p>
+<div class="sitegrid">
+  <div class="site"><a href="https://www.bleepingcomputer.com/news/security/">bleepingcomputer.com</a><br>Security news list read; article pages returned 403</div>
+  <div class="site"><a href="https://thehackernews.com/">thehackernews.com</a><br>Front page and articles read</div>
+  <div class="site"><a href="https://www.securityweek.com/">securityweek.com</a><br>Front page and articles read</div>
+  <div class="site"><a href="https://www.darkreading.com/">darkreading.com</a><br>Blocked (HTTP 403)</div>
+  <div class="site"><a href="https://krebsonsecurity.com/">krebsonsecurity.com</a><br>Front page read; no new posts this week</div>
+  <div class="site"><a href="https://therecord.media/">therecord.media</a><br>Front page and articles read</div>
+  <div class="site"><a href="https://www.cybersecuritydive.com/">cybersecuritydive.com</a><br>Front page read; few dates shown</div>
+  <div class="site"><a href="https://www.infosecurity-magazine.com/">infosecurity-magazine.com</a><br>Blocked (HTTP 403)</div>
+  <div class="site"><a href="https://www.scworld.com/">scworld.com</a><br>Blocked (HTTP 403)</div>
+  <div class="site"><a href="https://www.csoonline.com/">csoonline.com</a><br>Front page and article read</div>
+  <div class="site"><a href="https://www.helpnetsecurity.com/">helpnetsecurity.com</a><br>Front page and article read</div>
+  <div class="site"><a href="https://www.theregister.com/security/">theregister.com/security</a><br>Front page and article read</div>
+  <div class="site"><a href="https://cyberscoop.com/">cyberscoop.com</a><br>Front page and article read; no dates shown</div>
+  <div class="site"><a href="https://arstechnica.com/security/">arstechnica.com/security</a><br>Blocked; not worked around</div>
+</div>
+
+<footer>Generated by Claude. Runs every Monday morning; this edition covers news through November 30, 2026. Summaries are written from the linked articles; the Air Force item relies on AP reporting carried by SecurityWeek, and the Juniper and Xen Orchestra details come from The Hacker News&rsquo; roundup of CISA&rsquo;s November 25 additions.</footer>
+
+</div>
+</body>
+</html>
