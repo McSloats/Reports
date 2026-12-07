@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly Cyber Trends Report - 2026-12-07</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --surface: #ffffff;
+    --text: #17191c;
+    --muted: #5b626b;
+    --border: #dfe3e8;
+    --accent: #1d4ed8;
+    --accent-soft: #e6edff;
+    --warn: #b45309;
+    --warn-soft: #fff4e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f1216;
+      --surface: #171b21;
+      --text: #e8eaed;
+      --muted: #9aa3ae;
+      --border: #2a313a;
+      --accent: #7aa2ff;
+      --accent-soft: #1b2744;
+      --warn: #f5b04c;
+      --warn-soft: #2c2212;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0f1216;
+    --surface: #171b21;
+    --text: #e8eaed;
+    --muted: #9aa3ae;
+    --border: #2a313a;
+    --accent: #7aa2ff;
+    --accent-soft: #1b2744;
+    --warn: #f5b04c;
+    --warn-soft: #2c2212;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 32px 16px 64px; }
+  header h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 6px; }
+  header p { margin: 0; color: var(--muted); }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .chip {
+    font-size: .8rem; padding: 3px 10px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--accent); border: 1px solid var(--border);
+  }
+  h2 { font-size: 1.2rem; margin: 40px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 20px; margin: 0 0 16px;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 1.1rem; line-height: 1.35; }
+  .rank {
+    display: inline-block; min-width: 28px; text-align: center; margin-right: 8px;
+    background: var(--accent); color: #fff; border-radius: 6px; font-weight: 700; font-size: .95rem;
+  }
+  .card p { margin: 0 0 10px; }
+  .card ul { margin: 0 0 10px; padding-left: 20px; }
+  .card li { margin: 4px 0; }
+  .sources { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--border); font-size: .88rem; }
+  .sources strong { color: var(--muted); display: block; margin-bottom: 4px; font-weight: 600; }
+  .sources a { display: block; word-break: break-all; color: var(--accent); margin: 2px 0; }
+  a { color: var(--accent); }
+  .tsa { border-left: 4px solid var(--warn); background: var(--warn-soft); }
+  .tsa h3 { color: var(--warn); }
+  .note { font-size: .88rem; color: var(--muted); }
+  .sitegrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 14px 0; }
+  .site { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; font-size: .92rem; }
+  .site a { font-weight: 600; word-break: break-all; }
+  footer { margin-top: 40px; color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>🛡️ Weekly Cyber Trends Report</h1>
+  <p>Monday, December 7, 2026 &middot; Coverage window: November 30 &ndash; December 7, 2026</p>
+  <div class="meta">
+    <span class="chip">Top 5 trends</span>
+    <span class="chip">TSA watch</span>
+    <span class="chip">10 of 14 outlets reachable</span>
+    <span class="chip">Sources linked under every entry</span>
+  </div>
+</header>
+<p class="note"><strong>Since last week:</strong> This report avoids the topics in the <a href="2026-11-30.html">November 30 report</a> and the <a href="2026-11-23.html">November 23 report</a> and includes one follow-up (trend 3, AI-agent attacks, last covered November 30), so the ARTEX takedown and ArtexPot hack-back research, Microsoft&rsquo;s still-offline Agent Framework and new SoftwareOK download findings were left out as developments of stories already covered.</p>
+
+<h2>Top 5 cyber trends of the past week</h2>
+
+<article class="card">
+  <h3><span class="rank">1</span>AI labs find weaknesses in today&rsquo;s cryptography, and governments and browsers rush toward post-quantum</h3>
+  <p>OpenAI and Anthropic confirmed on December 5 that their researchers, using unreleased models, independently found weaknesses in the underlying mathematics of unnamed, widely used cryptographic algorithms, the findings behind a December 3 NSA advisory telling national security system owners to &ldquo;immediately accelerate&rdquo; post-quantum migration and to flag elliptic curves other than P-384 and P-521, while a joint ONCD, NSA and CISA statement and the UK NCSC&rsquo;s CTO Ollie Whitehouse both called the discovery valid but not an immediate, widespread threat. Google said Chrome will stop trusting any certificate chain containing an ECDSA P-256 CA key from March 15, 2027 (ctlogs.dev counts 64 such issuing CAs, which signed 27.5% of November&rsquo;s 629.3 million new TLS certificates), Mozilla said Firefox will prefer P-384 when hybrid post-quantum key exchange is unavailable, and both AI labs moved their own post-quantum migrations up to the first half of 2027.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/">https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/</a>
+    <a href="https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html">https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html</a>
+    <a href="https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346">https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346</a>
+    <a href="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html">https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html</a>
+  </div>
+</article>
+<article class="card">
+  <h3><span class="rank">2</span>An unpatched Exchange zero-day leads a week of exploited flaws in Azure, PingIDM, TeamCity, OpenEMR, Veeam and Acronis</h3>
+  <p>Microsoft disclosed on December 6&ndash;7 that OWA cross-site scripting flaw CVE-2026-145693 (CVSS 9.3, reported by Proofpoint) in Exchange Server Subscription Edition is being exploited with no patch yet, re-enabling the CVE-2026-42897 mitigation through the Emergency Mitigation Service and telling Exchange 2016 and 2019 users their servers will stay permanently vulnerable, while CISA added Azure API Management Classic flaw CVE-2026-139934 (CVSS 9.8, fixed server-side on November 19 and earlier tied by Norway to attacks on energy firms) and PingIDM privilege flaws CVE-2026-80325 and CVE-2026-80326 (both CVSS 9.3) to its KEV catalog. watchTowr saw JetBrains TeamCity On-Premises build-agent impersonation bug CVE-2026-136858 (CVSS 9.1, fixed in 2026.1.7, 2026.2.3 and 2026.3) exploited a day after its December 2 disclosure, VulnCheck logged more than 1,000 attacks on eight OpenEMR flaws fixed in 8.5.0 (including CVSS 9.9 file-read bug CVE-2026-24849) that led to stolen database credentials, web shells and SSH backdoors, Canada&rsquo;s cyber centre flagged exploitation of Veeam Service Provider Console flaws CVE-2026-58072 and CVE-2026-58073 patched in August, and Acronis confirmed limited attacks on its cPanel &amp; WHM backup plugin through CVE-2026-87887 (CVSS 7.5).</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html">https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html</a>
+    <a href="https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html">https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</a>
+    <a href="https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/">https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/</a>
+    <a href="https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html">https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</a>
+    <a href="https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/">https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/</a>
+  </div>
+</article>
+<article class="card">
+  <h3><span class="rank">3</span>Follow-up: CISA and the FBI sound the alarm on AI-agent attacks as DoorDash, the ABA and the UK&rsquo;s DWP blame AI tools</h3>
+  <p>Since last week&rsquo;s ARTEX update, CISA said on November 30 that it has responded to &ldquo;numerous incidents&rdquo; in which attackers used agentic frameworks including ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI against federal, state and local agencies and critical infrastructure, and an FBI public service announcement on December 5 listed 102 IP addresses tied to AI-automated attacks and urged defenders to automate credential revocation and system isolation. DoorDash said intruders &ldquo;used automated AI tools&rdquo; to reach its systems from October 22 to November 25 and take user emails plus some names, phone numbers and delivery addresses in the US, Australia, Canada and New Zealand, the American Bar Association blamed &ldquo;AI-powered malicious activity&rdquo; for keeping its website down since November 24, and UK Work and Pensions Secretary Pat McFadden told MPs the DWP incident noted last week was &ldquo;a deliberate and malicious attack enabled by AI tools&rdquo; as he announced three reviews.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752">https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752</a>
+    <a href="https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/">https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/</a>
+    <a href="https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/">https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/</a>
+    <a href="https://therecord.media/american-bar-extended-website-outage-ai-attacks">https://therecord.media/american-bar-extended-website-outage-ai-attacks</a>
+    <a href="https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605">https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605</a>
+  </div>
+</article>
+<article class="card">
+  <h3><span class="rank">4</span>Big-name breaches and extortion: Foxconn, Nvidia, Woolworths, Principal Financial and French banks</h3>
+  <p>Foxconn confirmed in a December 2 filing that attackers reached some of its servers after the WhiteArmor group claimed 55GB of data, including more than 200,000 job-candidate records, and demanded $15 million in Bitcoin by December 19, Inc Ransomware claimed about 650GB of Nvidia chip documentation and roadmaps and said it phoned executives&rsquo; relatives (unverified, and Nvidia did not comment), and Australian retailer Woolworths took its Everyday Rewards database offline after names, birth dates, addresses, contact details and card numbers of about 14 million members were compromised. Principal Financial Group, which serves about 83 million customers, took all its systems offline for several days after spotting suspicious activity late on December 2 (saying it has found no impact on customer data), Liberty Mutual confirmed a breach involving a third-party vendor, and French bank BRED suspended online banking after hackers exposed identity data and IBANs of under 3% of its 1.7 million customers, following November intrusions at Cr&eacute;dit Mutuel Ark&eacute;a (about &euro;118 million in fraudulent transactions) and Banque Delubac.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/">https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/</a>
+    <a href="https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398">https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398</a>
+    <a href="https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540">https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540</a>
+    <a href="https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/">https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/</a>
+    <a href="https://therecord.media/france-cyberattack-bred-breach">https://therecord.media/france-cyberattack-bred-breach</a>
+  </div>
+</article>
+<article class="card">
+  <h3><span class="rank">5</span>Squeezing the ransomware economy: the SEVA laundering takedown, a UK payment ban and a BreachForums leak</h3>
+  <p>Germany&rsquo;s BKA and Frankfurt&rsquo;s ZIT prosecutors, working with Serbia, Czechia and the US, shut down the SEVA crypto-laundering service on December 1&ndash;2, arresting two 37-year-old Russian alleged operators in Belgrade, freezing more than &euro;270 million and seizing 12 million chat messages from a platform that moved about $620 million in Bitcoin for clients including Conti, Rhysida and Trickbot. The UK said on December 3 that its upcoming National Security Bill will ban ransom payments by public bodies and critical infrastructure operators, require medium and large organizations to report ransomware attacks within 72 hours and make others disclose any payment within 24 hours, while a rival hacker leaked the BreachForums database, exposing more than 711,000 unique email addresses and Argon2-hashed passwords according to Have I Been Pwned.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down/">https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down/</a>
+    <a href="https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622">https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622</a>
+    <a href="https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/">https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/</a>
+    <a href="https://www.theregister.com/cyber-crime/2026/12/02/rival-hackers-put-breachforums-on-the-wrong-side-of-a-data-dump/5313957">https://www.theregister.com/cyber-crime/2026/12/02/rival-hackers-put-breachforums-on-the-wrong-side-of-a-data-dump/5313957</a>
+  </div>
+</article>
+
+<h2>TSA watch: cybersecurity news mentioning TSA</h2>
+
+<article class="card tsa">
+  <h3>TSA reportedly launches &ldquo;Resilient SI&rdquo; to defend critical infrastructure against AI-enabled attacks (headline level)</h3>
+  <p>Huntress announced on December 4 that it was chosen for a federal initiative to defend critical infrastructure against AI-powered adversaries, which HSToday headlines as TSA&rsquo;s Resilient SI initiative bringing together cybersecurity and AI companies to protect US critical infrastructure. The Huntress and HSToday pages could not be reached from this environment and none of the ten reviewed outlets covered the program, so it is described here only at headline level, and no other TSA-related cyber news from November 30 to December 7 was found.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://www.huntress.com/press-release/huntress-resilient-critical-infrastructure">https://www.huntress.com/press-release/huntress-resilient-critical-infrastructure</a>
+    <a href="https://www.hstoday.us/subject-matter-areas/ai-and-advanced-tech/tsas-resilient-si-initiative-brings-together-cybersecurity-and-ai-companies-to-protect-u-s-critical-infrastructure/">https://www.hstoday.us/subject-matter-areas/ai-and-advanced-tech/tsas-resilient-si-initiative-brings-together-cybersecurity-and-ai-companies-to-protect-u-s-critical-infrastructure/</a>
+  </div>
+</article>
+
+<h2>Where this report looks</h2>
+<p class="note">Ten outlets were reachable and reviewed through their front pages or security sections and linked articles, though Cybersecurity Dive and CyberScoop showed few or no dates and Krebs on Security had one new post this week. Dark Reading, Infosecurity Magazine and SC Media returned HTTP 403 errors and <a href="https://arstechnica.com/security/">arstechnica.com/security</a> was blocked, and none of these blocks were worked around.</p>
+<div class="sitegrid">
+  <div class="site"><a href="https://www.bleepingcomputer.com/news/security/">bleepingcomputer.com</a><br>Security news list and articles read</div>
+  <div class="site"><a href="https://thehackernews.com/">thehackernews.com</a><br>Front page, weekly recap listing and articles read</div>
+  <div class="site"><a href="https://www.securityweek.com/">securityweek.com</a><br>Front page and articles read</div>
+  <div class="site"><a href="https://www.darkreading.com/">darkreading.com</a><br>Blocked (HTTP 403)</div>
+  <div class="site"><a href="https://krebsonsecurity.com/">krebsonsecurity.com</a><br>Front page read; one new post (Dec 2)</div>
+  <div class="site"><a href="https://therecord.media/">therecord.media</a><br>Front page and articles read</div>
+  <div class="site"><a href="https://www.cybersecuritydive.com/">cybersecuritydive.com</a><br>Front page read; few dates shown</div>
+  <div class="site"><a href="https://www.infosecurity-magazine.com/">infosecurity-magazine.com</a><br>Blocked (HTTP 403)</div>
+  <div class="site"><a href="https://www.scworld.com/">scworld.com</a><br>Blocked (HTTP 403)</div>
+  <div class="site"><a href="https://www.csoonline.com/">csoonline.com</a><br>Front page and article read</div>
+  <div class="site"><a href="https://www.helpnetsecurity.com/">helpnetsecurity.com</a><br>Front page and articles read</div>
+  <div class="site"><a href="https://www.theregister.com/security/">theregister.com/security</a><br>Front page and articles read</div>
+  <div class="site"><a href="https://cyberscoop.com/">cyberscoop.com</a><br>Front page read; no dates shown</div>
+  <div class="site"><a href="https://arstechnica.com/security/">arstechnica.com/security</a><br>Blocked; not worked around</div>
+</div>
+
+<footer>Generated by Claude. Runs every Monday morning; this edition covers news through December 7, 2026. Summaries are written from the linked articles; the TSA item rests on search-result headlines because its source pages were unreachable, and the Nvidia and Foxconn data claims come from extortion groups and were not independently verified.</footer>
+
+</div>
+</body>
+</html>
