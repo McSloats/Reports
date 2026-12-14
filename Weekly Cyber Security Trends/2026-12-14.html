@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly Cyber Trends Report - 2026-12-14</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --surface: #ffffff;
+    --text: #17191c;
+    --muted: #5b626b;
+    --border: #dfe3e8;
+    --accent: #1d4ed8;
+    --accent-soft: #e6edff;
+    --warn: #b45309;
+    --warn-soft: #fff4e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f1216;
+      --surface: #171b21;
+      --text: #e8eaed;
+      --muted: #9aa3ae;
+      --border: #2a313a;
+      --accent: #7aa2ff;
+      --accent-soft: #1b2744;
+      --warn: #f5b04c;
+      --warn-soft: #2c2212;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0f1216;
+    --surface: #171b21;
+    --text: #e8eaed;
+    --muted: #9aa3ae;
+    --border: #2a313a;
+    --accent: #7aa2ff;
+    --accent-soft: #1b2744;
+    --warn: #f5b04c;
+    --warn-soft: #2c2212;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 32px 16px 64px; }
+  header h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 6px; }
+  header p { margin: 0; color: var(--muted); }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .chip {
+    font-size: .8rem; padding: 3px 10px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--accent); border: 1px solid var(--border);
+  }
+  h2 { font-size: 1.2rem; margin: 40px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 20px; margin: 0 0 16px;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 1.1rem; line-height: 1.35; }
+  .rank {
+    display: inline-block; min-width: 28px; text-align: center; margin-right: 8px;
+    background: var(--accent); color: #fff; border-radius: 6px; font-weight: 700; font-size: .95rem;
+  }
+  .card p { margin: 0 0 10px; }
+  .card ul { margin: 0 0 10px; padding-left: 20px; }
+  .card li { margin: 4px 0; }
+  .sources { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--border); font-size: .88rem; }
+  .sources strong { color: var(--muted); display: block; margin-bottom: 4px; font-weight: 600; }
+  .sources a { display: block; word-break: break-all; color: var(--accent); margin: 2px 0; }
+  a { color: var(--accent); }
+  .tsa { border-left: 4px solid var(--warn); background: var(--warn-soft); }
+  .tsa h3 { color: var(--warn); }
+  .note { font-size: .88rem; color: var(--muted); }
+  .sitegrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 14px 0; }
+  .site { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; font-size: .92rem; }
+  .site a { font-weight: 600; word-break: break-all; }
+  footer { margin-top: 40px; color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>🛡️ Weekly Cyber Trends Report</h1>
+  <p>Monday, December 14, 2026 &middot; Coverage window: December 7 &ndash; 14, 2026</p>
+  <div class="meta">
+    <span class="chip">Top 5 trends</span>
+    <span class="chip">TSA watch</span>
+    <span class="chip">9 of 14 outlets reachable</span>
+    <span class="chip">Sources linked under every entry</span>
+  </div>
+</header>
+<p class="note"><strong>Since last week:</strong> All five trends are new topics, chosen to avoid everything in the <a href="2026-12-07.html">December 7 report</a> and the <a href="2026-11-30.html">November 30 report</a>, so there are no follow-ups and newer developments in the Woolworths, Principal Financial, Nvidia, DoorDash, Mitel MiCollab and AI-cryptography stories were left out.</p>
+
+<h2>Top 5 cyber trends of the past week</h2>
+
+<article class="card">
+  <h3><span class="rank">1</span>&ldquo;NemesIIS&rdquo; and a second IIS bug put thousands of Windows web servers under mass attack</h3>
+  <p>Microsoft patched NemesIIS (CVE-2026-142748, CVSS 9.8), an unauthenticated ASP.NET remote code execution flaw in .NET Framework 3.5 and 4.6.2&ndash;4.8.1 found by Searchlight Cyber, on December 8, and exploitation began within hours: Huntress counted 3,395 compromised servers at 3,066 organizations by December 12, and attackers stole ASP.NET machineKeys that keep working after patching, dropped web shells and cryptominers, and deployed Mallox, Sorry and Weaxor ransomware. Infrawatch said a Chinese-speaking actor used the ARTEX agentic framework to plant web shells on 81 servers at 65 US government bodies (7 federal agencies, 3 courts, 10 state agencies, 45 municipal bodies) in under 13 hours, Etherscan said it was breached through NemesIIS and the HTTP.sys leak IIS2Bleed (CVE-2026-145705), and Microsoft shipped an out-of-band December 10 fix for a second exploited IIS flaw, Forms-authentication bypass CVE-2026-105519 (CVSS 8.1), which CISA gave agencies until December 13 to patch.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/">https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/</a>
+    <a href="https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/">https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/</a>
+    <a href="https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html">https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html</a>
+    <a href="https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/">https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/</a>
+  </div>
+</article>
+<article class="card">
+  <h3><span class="rank">2</span>Security and remote-access gear exploited: Cisco email gateways, FortiManager, F5 BIG-IP, PAN-OS SAML and a TeamViewer 10/10 chain</h3>
+  <p>Cisco said on December 9 that attackers are exploiting CVE-2026-131530 in Secure Email Gateway, where a crafted email header gives unauthenticated root command execution (fixed in Anti-Spam engine 3.13.3-118, with no workaround), Fortinet confirmed in-the-wild attacks on FortiManager through unauthenticated auth-bypass CVE-2026-147577 (CVSS 9.6, fixed in 7.6.9 and 8.0.3), and F5 confirmed exploitation of BIG-IP APM code-injection flaw CVE-2026-145717 (CVSS 9.8) plus an SSRF in its AI Guardrails product (CVE-2026-144435), all of which went into CISA&rsquo;s KEV catalog. Palo Alto Networks reported exploit attempts against PAN-OS SAML signature-validation flaw CVE-2026-0342 (CVSS 8.3), which can crash firewalls into maintenance mode or send requests to internal services and has more hotfixes due December 16, while TeamViewer disclosed a CVSS 10 remote code execution chain (CVE-2026-125690) in its Remote, Tensor and ONE clients that it says has not been exploited, adding a server-side restriction until users update.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/">https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/</a>
+    <a href="https://www.csoonline.com/article/4259383/critical-flaw-in-fortinet-fortimanager-and-fortianalyzer-under-attack.html">https://www.csoonline.com/article/4259383/critical-flaw-in-fortinet-fortimanager-and-fortianalyzer-under-attack.html</a>
+    <a href="https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html">https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html</a>
+    <a href="https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/">https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/</a>
+    <a href="https://www.csoonline.com/article/4257731/teamviewers-critical-rce-flaw-could-give-attackers-the-keys-to-the-enterprise.html">https://www.csoonline.com/article/4257731/teamviewers-critical-rce-flaw-could-give-attackers-the-keys-to-the-enterprise.html</a>
+  </div>
+</article>
+<article class="card">
+  <h3><span class="rank">3</span>Developer infrastructure under fire: HashiCorp&rsquo;s CI and HCP Terraform, GitHub&rsquo;s customer notice and a Vite bug used to steal AI-coding credentials</h3>
+  <p>HashiCorp found on December 5 that two compromised automation accounts had pushed secret-stealing branches into its GitHub repositories, with Aikido confirming credential theft from at least six (including Vault, Packer and the AWS, Google Cloud and Azure Terraform providers), and on December 9 it suspended HCP Terraform over separate unauthorized access that it later said affected a &ldquo;small subset&rdquo; of customers, while saying it found no tampered releases or misuse of its signing key. GitHub notified enterprise customers on December 10 that a May intrusion, which started with a malicious Nx Console VS Code extension and was claimed by TeamPCP, copied about 4,300 internal repositories containing customer account and support records, and Lupovis reported attackers exploiting Vite dev-server flaw CVE-2026-140097 (CVSS 9.1, in CISA&rsquo;s KEV catalog) to plant a backdoor that steals Claude Code, OpenAI Codex and Gemini CLI credentials plus cloud and Kubernetes secrets from 48 addresses in 20 countries.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft/">https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft/</a>
+    <a href="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html">https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</a>
+    <a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html">https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html</a>
+    <a href="https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html">https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</a>
+  </div>
+</article>
+<article class="card">
+  <h3><span class="rank">4</span>Attacks shut down operations: Munich Re, LG Energy Solution, AGCO, the Czech Interior Ministry, UKAEA and US state unemployment systems</h3>
+  <p>Reinsurer Munich Re took all its internet-facing systems offline worldwide after attacks on several group companies and began a staged restart on December 7, LG Energy Solution halted production at all 15 battery plants in Korea, the US, China and Poland after an attack detected early on December 6 (10 had resumed within about a day), and AGCO told the SEC that a November 15 breach of its PTx precision-farming unit has halted some facilities and will materially hit its results. The Czech Interior Ministry cut its whole network off from the internet on December 10, suspending passport, ID and driver&rsquo;s-license issuance and the eDoklady app, the UK Atomic Energy Authority shut some Microsoft services after an incident it called contained on December 12, and a US official told the AP that AI-backed attacks hit 17 state unemployment systems in a week, forcing at least seven offline (including Kansas, Louisiana, Maryland and New Jersey), with several outages traced to suspicious activity at vendor CGI.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://therecord.media/munich-re-cyber-insurance-offline">https://therecord.media/munich-re-cyber-insurance-offline</a>
+    <a href="https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/">https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/</a>
+    <a href="https://therecord.media/agco-agriculture-company-ptx-hacked">https://therecord.media/agco-agriculture-company-ptx-hacked</a>
+    <a href="https://therecord.media/cyberattack-hits-czech-interior-ministry">https://therecord.media/cyberattack-hits-czech-interior-ministry</a>
+    <a href="https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/">https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/</a>
+    <a href="https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident">https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident</a>
+  </div>
+</article>
+<article class="card">
+  <h3><span class="rank">5</span>Big data breaches, many through vendors: European airlines via APEXX, Avant&rsquo;s 11 million and Australia Post&rsquo;s 5 million</h3>
+  <p>A breach at London payment firm APEXX Global exposed booking and contact data of about 500,000 Ryanair passengers, roughly 75,000 Jet2 customers and about 100 Virgin Atlantic customers, while Wizz Air (email addresses and password hashes, detected December 10) and LOT Polish Airlines (through a claims-handling provider&rsquo;s stolen credentials) disclosed separate incidents. Online lender Avant told regulators that intruders who used a vendor&rsquo;s credentials from April 8 exposed data, including Social Security, ID and bank account numbers, of 10,986,148 people, after the N0n extortion group leaked it, and Australia Post said hackers took names, addresses and emails of 5 million customers plus details of 335,000 current and former staff, in some cases including salaries.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/">https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/</a>
+    <a href="https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/">https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/</a>
+    <a href="https://therecord.media/australia-post-hacked-employee-customer-data-breached">https://therecord.media/australia-post-hacked-employee-customer-data-breached</a>
+  </div>
+</article>
+
+<h2>TSA watch: cybersecurity news mentioning TSA</h2>
+
+<article class="card tsa">
+  <h3>No TSA-related cyber news found this week</h3>
+  <p>None of the nine reachable outlets or targeted searches turned up a December 7&ndash;14, 2026 story mentioning TSA in a cyber context, even in coverage of this week&rsquo;s European airline breaches, and there were no new developments in the Resilient SI program covered last week. Not from this week and unverified: posts on X around December 3 claimed a TSA system outage affecting airport security checks was caused by a cyberattack, but search results show TSA has not confirmed the outage or its cause, and the one write-up found could not be opened from this environment, so the claim is given here only at headline level.</p>
+  <div class="sources">
+    <strong>Sources</strong>
+    <a href="https://x.com/Jeremybtc/status/2128442190330581288">https://x.com/Jeremybtc/status/2128442190330581288</a>
+    <a href="https://coinpedia.org/crypto-live-news/was-tsa-hit-by-a-cyberattack-what-we-know-about-the-reported-outage/">https://coinpedia.org/crypto-live-news/was-tsa-hit-by-a-cyberattack-what-we-know-about-the-reported-outage/</a>
+  </div>
+</article>
+
+<h2>Where this report looks</h2>
+<p class="note">Nine outlets were reachable and reviewed through their front pages or security sections and linked articles; Cybersecurity Dive and CyberScoop showed few dates, and The Register was read through its own redirect to tollbit.theregister.com. BleepingComputer, Dark Reading, Infosecurity Magazine and SC Media returned HTTP 403 errors, arstechnica.com was blocked, and replacement outlets (securityaffairs.com, hackread.com, bankinfosecurity.com) are outside this session&rsquo;s network allowlist, so the ten-site target was missed and no block was worked around.</p>
+<div class="sitegrid">
+  <div class="site"><a href="https://www.bleepingcomputer.com/news/security/">bleepingcomputer.com</a><br>Blocked (HTTP 403)</div>
+  <div class="site"><a href="https://thehackernews.com/">thehackernews.com</a><br>Front page and articles read; no weekly recap listed</div>
+  <div class="site"><a href="https://www.securityweek.com/">securityweek.com</a><br>Front page and articles read</div>
+  <div class="site"><a href="https://www.darkreading.com/">darkreading.com</a><br>Blocked (HTTP 403)</div>
+  <div class="site"><a href="https://krebsonsecurity.com/">krebsonsecurity.com</a><br>Front page read; two new posts (Dec 8, Dec 11)</div>
+  <div class="site"><a href="https://therecord.media/">therecord.media</a><br>Front page and articles read</div>
+  <div class="site"><a href="https://www.cybersecuritydive.com/">cybersecuritydive.com</a><br>Front page read; few dates shown</div>
+  <div class="site"><a href="https://www.infosecurity-magazine.com/">infosecurity-magazine.com</a><br>Blocked (HTTP 403)</div>
+  <div class="site"><a href="https://www.scworld.com/">scworld.com</a><br>Blocked (HTTP 403)</div>
+  <div class="site"><a href="https://www.csoonline.com/">csoonline.com</a><br>Front page and articles read</div>
+  <div class="site"><a href="https://www.helpnetsecurity.com/">helpnetsecurity.com</a><br>Front page and articles read</div>
+  <div class="site"><a href="https://www.theregister.com/security/">theregister.com/security</a><br>Section front read via site redirect</div>
+  <div class="site"><a href="https://cyberscoop.com/">cyberscoop.com</a><br>Front page and article read; no dates shown</div>
+  <div class="site"><a href="https://arstechnica.com/security/">arstechnica.com/security</a><br>Blocked; not worked around</div>
+</div>
+
+<footer>Generated by Claude. Runs every Monday morning; this edition covers news through December 14, 2026. Summaries are written from the linked articles; the TSA item is unverified and rests on search-result text because its source pages could not be opened.</footer>
+
+</div>
+</body>
+</html>
